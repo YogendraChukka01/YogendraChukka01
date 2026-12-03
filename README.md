@@ -1,4 +1,4 @@
-# Hey, I’m Yogi 👋
+# Hey, I’m Yogi 👋 
 
 **I build local-first AI apps, full-stack products, and developer tools you can actually run.**
 
