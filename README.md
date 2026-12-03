@@ -32,13 +32,13 @@ I build **agentic AI systems, RAG infrastructure, and developer tools** with a f
 ### [Chief-AI](https://github.com/YogendraChukka01/Chief-AI)
 **Multi-agent orchestration system** designed around specialized AI departments and agents.
 
-### [Nephy-Agent](https://github.com/YogendraChukka01/Nephy-Agent)
+### Nephy-Agent
 **Experimental agent framework** focused on the mechanics and infrastructure behind autonomous AI workflows.
 
 ### [Portable-Opencode](https://github.com/YogendraChukka01/Portable-Opencode)
 **Portable AI developer environment** designed to run OpenCode across systems without a conventional installation.
 
-### [pedagogyguard-ai](https://github.com/YogendraChukka01/pedagogyguard-ai)
+### pedagogyguard-ai
 **VS Code extension** that uses the Socratic method to make AI-assisted learning more deliberate.
 
 ---
