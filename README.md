@@ -1,26 +1,32 @@
-# yo, i'm yogi 👋
+# Hey, I’m Yogi 👋
 
-**I build AI apps, local-first tools, and the stuff that makes them actually usable.**
+**I build local-first AI apps, full-stack products, and developer tools you can actually run.**
 
-The demo runs on my laptop. Cool. Now can someone else run it?
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yogendra-chukka-a72b61367) [![GitHub repositories](https://img.shields.io/badge/All%20repos-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YogendraChukka01?tab=repositories)
 
-## start here
+## About me
 
-| Project | What I’m building |
+- I build AI tools with practical interfaces, from document Q&A to desktop assistants.
+- I’m working on better retrieval evaluation: did the answer get better, and can I show why?
+- I like projects that someone else can run without a walkthrough: clear setup, useful tests, and honest docs.
+
+## Featured & upcoming
+
+| Project | Status | What it does | Stack |
+| --- | --- | --- | --- |
+| [**AdaptiveAgent**](https://github.com/YogendraChukka01/AdaptiveAgent) | ![In progress](https://img.shields.io/badge/In%20progress-2563EB?style=flat-square) | Ask questions over documents, inspect the sources, and measure retrieval quality. | Python · FastAPI · LangGraph · Ollama · Next.js |
+| [**Sethu**](https://github.com/YogendraChukka01/smart-education-portal) | ![Live demo](https://img.shields.io/badge/Live%20demo-15803D?style=flat-square) | A campus-to-career portal for skills, mentorship, internships, and placements. | TypeScript · React · Express · Prisma · PostgreSQL |
+| [**Portable-Opencode**](https://github.com/YogendraChukka01/Portable-Opencode) | ![Available](https://img.shields.io/badge/Available-334155?style=flat-square) | Run OpenCode from a USB drive on Windows or Linux. | Batch · Bash · Node.js |
+| [**Yuna-Ai**](https://github.com/YogendraChukka01/Yuna-Ai) | ![Prototype](https://img.shields.io/badge/Prototype-7C3AED?style=flat-square) | A floating desktop assistant with voice and chat. **Next up:** verify the Windows installer on a clean machine. | Tauri · Rust · React · TypeScript · SQLite |
+
+**Where I started:** [Voice Assistant (Python)](https://github.com/YogendraChukka01/voice-assistant-python), an early Windows project for speech recognition and Notepad dictation.
+
+## Tech stack & tools
+
+| | |
 | --- | --- |
-| [**AdaptiveAgent**](https://github.com/YogendraChukka01/AdaptiveAgent) | A local-first RAG lab for asking questions over documents, inspecting the sources, and measuring whether retrieval got better. |
-| [**Sethu**](https://github.com/YogendraChukka01/smart-education-portal) | A full-stack campus-to-career portal for skill mapping, mentorship, internships, and placements. |
-| [**Portable-Opencode**](https://github.com/YogendraChukka01/Portable-Opencode) | A USB-first OpenCode setup for Windows and Linux. Take your coding environment with you. |
-
-## on the workbench
-
-- [**Yuna-Ai**](https://github.com/YogendraChukka01/Yuna-Ai) · A desktop assistant prototype with a floating chat UI, voice input, and a local history.
-- [**Voice Assistant (Python)**](https://github.com/YogendraChukka01/voice-assistant-python) · An early project from my school days: speech recognition, text-to-speech, and Notepad dictation. The origin story is still here.
-
-## my kind of stack
-
-**Python · TypeScript · FastAPI · Next.js · LangGraph · PostgreSQL · Docker**
-
-I like local models, quick feedback loops, and READMEs you can actually follow. If something’s still a prototype, I’d rather say so than call it production-ready.
-
-[All repos](https://github.com/YogendraChukka01?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/yogendra-chukka-a72b61367)
+| **Languages** | Python · TypeScript · JavaScript |
+| **Frontend** | React · Next.js · Tailwind CSS |
+| **Backend & data** | FastAPI · Express · PostgreSQL · SQLite · Prisma |
+| **AI & retrieval** | LangGraph · Ollama · Chroma |
+| **Dev tools** | Git · GitHub Actions · Docker · Bash |
