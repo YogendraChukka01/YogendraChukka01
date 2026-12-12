@@ -15,7 +15,6 @@
 | Project | Status | What it does | Stack |
 | --- | --- | --- | --- |
 | [**AdaptiveAgent**](https://github.com/YogendraChukka01/AdaptiveAgent) | ![In progress](https://img.shields.io/badge/In%20progress-2563EB?style=flat-square) | Ask questions over documents, inspect the sources, and measure retrieval quality. | Python · FastAPI · LangGraph · Ollama · Next.js |
-| [**Sethu**](https://github.com/YogendraChukka01/smart-education-portal) | ![Live demo](https://img.shields.io/badge/Live%20demo-15803D?style=flat-square) | A campus-to-career portal for skills, mentorship, internships, and placements. | TypeScript · React · Express · Prisma · PostgreSQL |
 | [**Portable-Opencode**](https://github.com/YogendraChukka01/Portable-Opencode) | ![Available](https://img.shields.io/badge/Available-334155?style=flat-square) | Run OpenCode from a USB drive on Windows or Linux. | Batch · Bash · Node.js |
 | [**Yuna-Ai**](https://github.com/YogendraChukka01/Yuna-Ai) | ![Prototype](https://img.shields.io/badge/Prototype-7C3AED?style=flat-square) | A floating desktop assistant with voice and chat. **Next up:** verify the Windows installer on a clean machine. | Tauri · Rust · React · TypeScript · SQLite |
 
