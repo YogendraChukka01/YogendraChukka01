@@ -1,31 +1,25 @@
-# Hey, I’m Yogi 👋 
+# Hey, I’m Yogi 👋
 
-**I build local-first AI apps, full-stack products, and developer tools you can actually run.**
+**AI/ML engineering student building local-first AI, creative tools, and software you can run yourself.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yogendra-chukka-a72b61367) [![GitHub repositories](https://img.shields.io/badge/All%20repos-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YogendraChukka01?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/yogendra-chukka-a72b61367) · [All repositories](https://github.com/YogendraChukka01?tab=repositories)
 
-## About me
+## Start here
 
-- I build AI tools with practical interfaces, from document Q&A to desktop assistants.
-- I’m working on better retrieval evaluation: did the answer get better, and can I show why?
-- I like projects that someone else can run without a walkthrough: clear setup, useful tests, and honest docs.
+| Project | What you can try | Stack |
+| --- | --- | --- |
+| [AdaptiveAgent](https://github.com/YogendraChukka01/AdaptiveAgent) | Ask a question over your documents, inspect the sources, and evaluate retrieval. | Python · FastAPI · LangGraph · Next.js |
+| [Chroma Engine](https://github.com/YogendraChukka01/Colour-grade) | Compare an adaptive photo grade with the original. [See the before/after sheet](https://github.com/YogendraChukka01/Colour-grade/blob/main/benchmarks/comparison.jpg). | Python · OpenCV · React |
+| [Portable OpenCode](https://github.com/YogendraChukka01/Portable-Opencode) | Carry an OpenCode setup on a USB drive for Windows or Linux. | Batch · Bash · Node.js |
 
-## Featured & upcoming
+## More experiments
 
-| Project | Status | What it does | Stack |
-| --- | --- | --- | --- |
-| [**AdaptiveAgent**](https://github.com/YogendraChukka01/AdaptiveAgent) | ![In progress](https://img.shields.io/badge/In%20progress-2563EB?style=flat-square) | Ask questions over documents, inspect the sources, and measure retrieval quality. | Python · FastAPI · LangGraph · Ollama · Next.js |
-| [**Portable-Opencode**](https://github.com/YogendraChukka01/Portable-Opencode) | ![Available](https://img.shields.io/badge/Available-334155?style=flat-square) | Run OpenCode from a USB drive on Windows or Linux. | Batch · Bash · Node.js |
-| [**Yuna-Ai**](https://github.com/YogendraChukka01/Yuna-Ai) | ![Prototype](https://img.shields.io/badge/Prototype-7C3AED?style=flat-square) | A floating desktop assistant with voice and chat. **Next up:** verify the Windows installer on a clean machine. | Tauri · Rust · React · TypeScript · SQLite |
+- [Tiny RAG + OKF](https://github.com/YogendraChukka01/OKF-bm25-retriever): a no-key demo that finds a rule and its linked exception in Markdown, then cites both.
+- [Maya](https://github.com/YogendraChukka01/Maya-virtual-Assistant): a browser assistant with voice, chat, and a Live2D avatar.
+- [Yuna](https://github.com/YogendraChukka01/Yuna-Ai) and [SREE](https://github.com/YogendraChukka01/voice-assistant-python): a Windows desktop assistant prototype and my early Python dictation project.
 
-**Where I started:** [Voice Assistant (Python)](https://github.com/YogendraChukka01/voice-assistant-python), an early Windows project for speech recognition and Notepad dictation.
+## Open source
 
-## Tech stack & tools
+I contribute to [Freefall](https://github.com/walidboulanouar/freefall). Recent work: [click-command parsing](https://github.com/walidboulanouar/freefall/pull/424) and [Windows test coverage](https://github.com/walidboulanouar/freefall/pull/450).
 
-| | |
-| --- | --- |
-| **Languages** | Python · TypeScript · JavaScript |
-| **Frontend** | React · Next.js · Tailwind CSS |
-| **Backend & data** | FastAPI · Express · PostgreSQL · SQLite · Prisma |
-| **AI & retrieval** | LangGraph · Ollama · Chroma |
-| **Dev tools** | Git · GitHub Actions · Docker · Bash |
+**Currently:** making retrieval easier to evaluate and building demos people can try without a walkthrough.
