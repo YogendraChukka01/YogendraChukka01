@@ -1,6 +1,6 @@
 # Hey, I’m Yogi 👋
 
-**AI/ML engineering student building local-first AI, creative tools, and software you can run yourself.**
+**AI/ML engineering student building local-first AI, creative tools, and software you can run yourself.** 
 
 [LinkedIn](https://www.linkedin.com/in/yogendra-chukka-a72b61367) · [All repositories](https://github.com/YogendraChukka01?tab=repositories)
 
